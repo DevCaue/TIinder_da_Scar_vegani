@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tinder de Comidas Veganas</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Tinder de Comidas Veganas</h1>
+        <p>Arraste para a direita para salvar, esquerda para passar. Sem login; favoritos ficam no seu navegador.</p>
+    </header>
+
+    <main class="app">
+        <section class="deck" id="deck"></section>
+
+        <div class="actions">
+            <button class="btn no" id="btnNo" aria-label="Não gostei">👎 Passar</button>
+            <button class="btn primary" id="btnInfo" aria-label="Ver detalhes">🍽️ Detalhes</button>
+            <button class="btn yes" id="btnYes" aria-label="Gostei">👍 Salvar</button>
+        </div>
+
+        <section class="favorites" id="favorites">
+            <h3>Favoritos salvos</h3>
+            <div class="fav-list" id="favList"></div>
+        </section>
+
+        <section class="empty" id="empty" style="display:none;">
+            <p>Você viu todas as receitas.</p>
+            <p>Toque em <strong>Recarregar</strong> para reiniciar o baralho.</p>
+            <button class="btn primary" id="btnReload">🔄 Recarregar</button>
+        </section>
+    </main>
+
+    <footer>
+        <small>Feito para explorar receitas veganas de um jeito leve e divertido.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
